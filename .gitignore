@@ -1,0 +1,28 @@
+# Lingkungan Virtual Python
+.venv/
+isara_env/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Pengaturan Editor
+.vscode/
+
+# File Log
+*.log
+
+# Data yang Dihasilkan
+# Abaikan semua folder yang berisi data hasil proses
+Hybrid_Data/
+Hybrid_Data_New/
+Hybrid_Data_New_V2/
+MP_Data/
+
+# Log Pelatihan TensorFlow
+Logs_*/
+Logs_Final_Augmented/
+Logs_Hybrid_Model_Final/
+
+# File sistem operasi
+.DS_Store
